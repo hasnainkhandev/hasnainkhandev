@@ -15,7 +15,7 @@
 
 ## About Me
 
-I'm a Full-Stack Software Engineer with 2+ years of experience, specializing in React.js. At MicroMerger, I worked on a government budgeting platform that moved a paper-based process online, contributing to its reporting and analytics capabilities:
+I'm a Full-Stack Software Engineer with 2+ years of experience, specializing in MERN Stack. At MicroMerger, I worked on a government budgeting platform that moved a paper-based process online, contributing to its reporting and analytics capabilities:
 
 - Built 12+ reporting modules with Excel export and print support.
 - Refactored the reporting system into a config-driven architecture, reducing the effort of adding a new report from ~10+ lines of component logic to a single configuration entry.
